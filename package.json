@@ -1,5 +1,5 @@
 {
-  "name": "happy-coder",
+  "name": "@caoer/happy-coder",
   "version": "0.11.2-0",
   "description": "Mobile and Web client for Claude Code and Codex",
   "author": "Kirill Dubovitskiy",
@@ -119,7 +119,8 @@
     "@types/parse-path": "7.0.3"
   },
   "publishConfig": {
-    "registry": "https://registry.npmjs.org"
+    "registry": "https://npm.pkg.github.com",
+    "@caoer:registry": "https://npm.pkg.github.com"
   },
   "packageManager": "yarn@1.22.22"
 }
